@@ -15,3 +15,9 @@
 @media(max-width:760px){.gallery{height:430px}.photo-card{width:72%;height:390px}.photo-position-0{transform:translate(-110%,-50%) scale(.68)}.photo-position-4{transform:translate(10%,-50%) scale(.68)}}
 
 .farewell{padding:80px 20px;text-align:center;background:#fbf1dc}.farewell h2{margin:0 0 30px;color:#a25432;font:italic 600 clamp(48px,5.5vw,76px) 'Playfair Display',Georgia,serif;letter-spacing:-.035em;line-height:1}.farewell img{display:block;width:min(100%,650px);height:auto;margin:auto;border-radius:8px}.farewell img[hidden]{display:none}
+
+.gallery-controls button{position:relative;display:grid;place-items:center;padding:0;flex:none;-webkit-appearance:none;appearance:none}
+.gallery-controls button::before{content:'';width:17px;height:1.5px;background:currentColor}
+.gallery-controls button::after{content:'';position:absolute;top:50%;width:7px;height:7px;border-top:1.5px solid currentColor;border-right:1.5px solid currentColor}
+#prev::after{left:12px;transform:translateY(-50%) rotate(-135deg)}
+#next::after{right:12px;transform:translateY(-50%) rotate(45deg)}
