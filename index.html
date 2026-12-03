@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#510e20">
+  <title>Фантазия — театральная студия</title>
+  <meta name="description" content="Театральная студия «Фантазия» — место, где начинается волшебство сцены.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,600;1,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <a class="brand" href="#top" aria-label="Фантазия — на главную"><span class="brand-star">✦</span><span>Фантазия<small>театральная студия</small></span></a>
+    <nav aria-label="Главная навигация"><a href="#about">Знакомство</a><a href="#gallery">О нас</a></nav>
+  </header>
+
+  <main id="top">
+    <section class="hero" id="about">
+      <div class="curtain curtain-left" aria-hidden="true"></div><div class="curtain curtain-right" aria-hidden="true"></div>
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow"><span>✦</span> ДОБРО ПОЖАЛОВАТЬ В НАШ МИР <span>✦</span></p>
+          <h1>Добрый день,<br><em>уважаемые гости!</em></h1>
+          <div class="gold-line"><span>✦</span></div>
+          <p class="hero-lead">Давайте знакомиться!</p>
+          <p class="hero-description">Здесь живут вдохновение, творчество и маленькое театральное волшебство.</p>
+          <a class="button" href="#gallery">Узнать о нас <span>↘</span></a>
+        </div>
+        <div class="portrait-wrap">
+          <div class="portrait-spark spark-one">✦</div><div class="portrait-spark spark-two">✧</div>
+          <div class="portrait-frame"><img src="images/irina.jpg" alt="Педагог театральной студии Ирина" onerror="this.hidden=true; this.nextElementSibling.hidden=false"><div class="portrait-placeholder" hidden><span>✦</span><strong>Место для фотографии</strong><small>Добавьте фото Ирины в папку images</small></div></div>
+          <div class="portrait-caption"><span>РАДЫ ЗНАКОМСТВУ</span><strong>Ваша «Фантазия»</strong><i>✦</i></div>
+        </div>
+      </div>
+      <div class="hero-bottom"><span>ТЕАТРАЛЬНАЯ СТУДИЯ «ФАНТАЗИЯ»</span><a href="#gallery">ЛИСТАЙТЕ ВНИЗ <span>↓</span></a><span>ТВОРИМ С ВДОХНОВЕНИЕМ</span></div>
+    </section>
+
+    <section class="gallery-section" id="gallery">
+      <div class="section-heading"><div><p class="eyebrow dark"><span>✦</span> НАША ТВОРЧЕСКАЯ ИСТОРИЯ</p><h2>Немного <em>о нас</em><span class="heading-star">✳</span></h2></div><p>Каждая встреча — новая история.<br>Давайте создавать их вместе!</p></div>
+      <div class="gallery-topline"><span>МОМЕНТЫ, КОТОРЫЕ НАС ВДОХНОВЛЯЮТ</span></div>
+      <div class="gallery" id="photo-gallery" tabindex="0" aria-label="Фотографии студии"></div>
+      <div class="gallery-controls"><button id="prev" aria-label="Предыдущая фотография">←</button><span id="photo-count" aria-live="polite"></span><button id="next" aria-label="Следующая фотография">→</button></div>
+    </section>
+
+    <section class="values"><div class="values-inner"><p class="eyebrow"><span>✦</span> В ЭТОМ ВСЯ МЫ <span>✦</span></p><h2>Мы <em>смелые.</em><br>Креативные.<br><em>Позитивные!</em></h2><div class="values-star">✳</div><p>И верим, что у каждого есть своя роль<br>в этом удивительном мире.</p></div></section>
+    <section class="farewell"><h2>До встречи!!!</h2><img src="images/afisha.jpg" alt="Афиша театральной студии «Фантазия»" onerror="this.hidden=true"></section>
+  </main>
+  <footer><a class="brand footer-brand" href="#top"><span class="brand-star">✦</span><span>Фантазия<small>театральная студия</small></span></a><p>ГУДО «Центр творчества детей и молодежи<br>Борисовского района»</p><span>2026</span></footer>
+  <script src="photos.js"></script><script src="script.js"></script>
+</body>
+</html>
