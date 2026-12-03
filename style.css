@@ -7,13 +7,18 @@
 .gallery-controls button span{display:block;font:normal 22px/1 Arial,sans-serif}
 .button span{font:normal 20px/1 Arial,sans-serif}
 
-/* Горизонтальная галерея */
-.gallery{position:relative;display:flex;align-items:center;gap:18px;height: auto;margin-right:8%;padding:12px 100% 20px 0;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:thin;scrollbar-color:#bb916e transparent}
-.photo-card{position:static;flex:0 0 auto;width:auto;height:auto;margin:0;overflow:visible;background:transparent;scroll-snap-align:start;opacity:0;transform:translateY(16px);transition:opacity .55s ease,transform .55s ease}
-.photo-card.is-visible{opacity:1;transform:translateY(0)}
-.photo-card img{display:block;width:auto;height:auto;max-width:min(75vw,700px);max-height:500px;object-fit:contain;border:1px solid #a65e32;border-radius:4px}
+/* Галерея фотографий */
+.gallery{position:relative;display:block;height:540px;margin-right:8%;padding:0;overflow:hidden}
+.photo-card{position:absolute;top:50%;left:50%;width:max-content;height:auto;max-width:70%;margin:0;background:transparent;overflow:visible}
+.photo-card img{display:block;width:auto;height:auto;max-width:min(65vw,700px);max-height:500px;object-fit:contain;border:1px solid #a65e32;border-radius:4px;animation:photo-appear .4s ease both}
+.photo-position-0{transform:translate(-130%,-50%) scale(.65);opacity:.35;z-index:1;cursor:pointer}
+.photo-position-1{transform:translate(-95%,-50%) scale(.8);opacity:.6;z-index:2;cursor:pointer}
+.photo-position-2{transform:translate(-50%,-50%);z-index:3}
+.photo-position-3{transform:translate(-5%,-50%) scale(.8);opacity:.6;z-index:2;cursor:pointer}
+.photo-position-4{transform:translate(30%,-50%) scale(.65);opacity:.35;z-index:1;cursor:pointer}
+@keyframes photo-appear{from{opacity:0}to{opacity:1}}
 .gallery-controls{align-items:center}
 .gallery-controls button:disabled{opacity:.4;cursor:default}
 #photo-count{min-width:70px;text-align:center;color:#713d2b;font-size:12px;font-weight:700}
-@media(max-width:760px){.photo-card img{max-width:80vw;max-height:65vh}}
-@media(prefers-reduced-motion:reduce){.photo-card{transition:none}.gallery{scroll-behavior:auto}}
+@media(max-width:760px){.gallery{height:430px}.photo-card{max-width:78%}.photo-card img{max-width:75vw;max-height:390px}}
+@media(prefers-reduced-motion:reduce){.photo-card img{animation:none}}
